@@ -1,6 +1,7 @@
 # Support Ticket Guidelines
 
 This document outlines the standard format for creating and managing support tickets for the RAAIN Data Tools project.
+Ideally, to be created in french, if not possible in english.
 
 ## Ticket Template
 
