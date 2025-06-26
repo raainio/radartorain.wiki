@@ -3,7 +3,9 @@
 This document outlines the standard format for creating and managing support tickets for the RAAIN Data Tools project.
 If you don't have access to Jira, you can use this Github repository to ask questions or report any concerns.
 
-Ideally, tickets could be created in french, if not possible in english.
+Ideally, tickets should be created in french, if not possible in english.
+
+⚠️ **Important** : For Jira, use the Jira markup format (see section “Jira format” below).
 
 ## Ticket Template
 
@@ -128,8 +130,40 @@ Ideally, to be created in french, if not possible in english.
 
 ### With Jira
 
-- Markdown are not supported using the API, prefer the HTML format
+- Markdown are not supported using the API, prefer the Jira format (below)
 - Use custom fields for Provider and Component
 - Create epics for major features
 - Use sprints for tracking progress
 - Link related development branches 
+
+## Jira format
+
+Warning: Jira uses its own markup system, different from Markdown:
+
+### Titles :
+- h1. Main title
+- h2. Subtitle
+- h3. Sub-subtitle
+
+### Lists :
+- * List item
+- Numbered list
+
+### Formatting:
+- *bold*
+- _italic_
+- {{code}}
+- {code}code block{code}
+
+### Links:
+- link text|URL]
+
+### Tables:
+||Header 1||Header 2||
+|Cell 1|Cell 2|
+
+### Acceptance criteria:
+Use simple bulleted lists:
+* Criteria 1
+* Criteria 2
+* Criteria 3
