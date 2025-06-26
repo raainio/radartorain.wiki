@@ -1,7 +1,9 @@
 # Support Ticket Guidelines
 
 This document outlines the standard format for creating and managing support tickets for the RAAIN Data Tools project.
-Ideally, to be created in french, if not possible in english.
+If you don't have access to Jira, you can use this Github repository to ask questions or report any concerns.
+
+Ideally, tickets could be created in french, if not possible in english.
 
 ## Ticket Template
 
@@ -16,8 +18,8 @@ Description:
    
    Impacted Component:
      Provider: [NOAA | MeteoFrance | RadarToRain | InfoClimat | N/A]
-     Module: [API | MeasureContainer | Task | Provider | Documentation | Other]
-     Specific Component: [e.g., NOAARadarMeasureContainer, Customer Task System, etc.]
+     Module: [UI | API | Polling | Task | Provider | Documentation | Other]
+     Specific Component: [e.g., Customer Task System, etc.]
    
    Screenshots/Visual Evidence:
      [Insert here a screenshot (GIF, image, or private link) that illustrates the issue or feature.
@@ -59,7 +61,7 @@ impacting our coverage and data analysis capabilities for this geographic area.
 
     Impacted Component:
         Provider: NOAA
-        Module: MeasureContainer
+        Module: Polling
         Specific Component: NOAARadarMeasureContainer
 
     Screenshots/Visual Evidence:
@@ -96,6 +98,8 @@ Additional Notes: Similar issues might affect other non-CONUS stations
 
 ## Best Practices
 
+Ideally, to be created in french, if not possible in english.
+
 1. Title Format:
     - Start with component/provider in brackets
     - Keep it concise but descriptive
@@ -124,6 +128,7 @@ Additional Notes: Similar issues might affect other non-CONUS stations
 
 ### With Jira
 
+- Markdown are not supported using the API, prefer the HTML format
 - Use custom fields for Provider and Component
 - Create epics for major features
 - Use sprints for tracking progress
