@@ -53,6 +53,8 @@ Description:
 
 ## Example: Bug Report
 
+
+```text
 Title: [NOAA] NEXRAD Level 2 data parsing fails for Alaska stations
 
 Description:
@@ -97,6 +99,7 @@ Related Tasks: NOAA-taskTestNexradDownload
 Configuration: Default NOAA provider settings
 Data Samples: /store/local.gitignored/PAKC_sample.txt
 Additional Notes: Similar issues might affect other non-CONUS stations
+```
 
 ## Best Practices
 
