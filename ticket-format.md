@@ -53,50 +53,50 @@ Description:
 
 ## Example: Bug Report
 
-Title: [NOAA] NEXRAD Level 2 data parsing fails for Alaska stations
+`Title: [NOAA] NEXRAD Level 2 data parsing fails for Alaska stations`
 
-Description:
-Context/Explanation:
-The NEXRAD Level 2 data parser is failing specifically for stations located in Alaska.
-This affects our ability to process weather radar data for the entire Alaska region,
-impacting our coverage and data analysis capabilities for this geographic area.
+`Description:`
+`Context/Explanation:`
+`The NEXRAD Level 2 data parser is failing specifically for stations located in Alaska.`
+`This affects our ability to process weather radar data for the entire Alaska region,`
+`impacting our coverage and data analysis capabilities for this geographic area.`
 
-    Impacted Component:
-        Provider: NOAA
-        Module: Polling
-        Specific Component: NOAARadarMeasureContainer
+    `Impacted Component:`
+        `Provider: NOAA`
+        `Module: Polling`
+        `Specific Component: NOAARadarMeasureContainer`
 
-    Screenshots/Visual Evidence:
-        Error output screenshot: [secure-link-to-screenshot]
+    `Screenshots/Visual Evidence:`
+        `Error output screenshot: [secure-link-to-screenshot]`
 
-    Environment:
-        RAAIN Version: 1.1.0
-        Node.js Version: 14.17.0
-        Python Version: 3.8.5
-        Operating System: Ubuntu 20.04
-        Provider API Version: NEXRAD Level 2
+    `Environment:`
+        `RAAIN Version: 1.1.0`
+        `Node.js Version: 14.17.0`
+        `Python Version: 3.8.5`
+        `Operating System: Ubuntu 20.04`
+        `Provider API Version: NEXRAD Level 2`
 
-Reproduction Scenario:
-Step 1: Configure NOAA provider with Alaska station (PAKC)
-Step 2: Run 'gulp NOAA-taskTestNexradDownload'
-Step 3: Check error output
+`Reproduction Scenario:`
+`Step 1: Configure NOAA provider with Alaska station (PAKC)`
+`Step 2: Run 'gulp NOAA-taskTestNexradDownload'`
+`Step 3: Check error output`
 
-    Expected Result:
-        Successful parsing and coordinate system conversion for Alaska station data
-    Actual Result:
-        "Invalid coordinate system" error in NOAARadarMeasureContainer
+    `Expected Result:`
+        `Successful parsing and coordinate system conversion for Alaska station data`
+    `Actual Result:`
+        `"Invalid coordinate system" error in NOAARadarMeasureContainer`
 
-Acceptance Criteria:
-[ ] Parser successfully handles Alaska region coordinate systems
-[ ] All NEXRAD stations in Alaska can be processed
-[ ] No coordinate system errors for any US territory
-[ ] Documentation updated with Alaska-specific considerations
+`Acceptance Criteria:`
+`[ ] Parser successfully handles Alaska region coordinate systems`
+`[ ] All NEXRAD stations in Alaska can be processed`
+`[ ] No coordinate system errors for any US territory`
+`[ ] Documentation updated with Alaska-specific considerations`
 
-Additional Information:
-Related Tasks: NOAA-taskTestNexradDownload
-Configuration: Default NOAA provider settings
-Data Samples: /store/local.gitignored/PAKC_sample.txt
-Additional Notes: Similar issues might affect other non-CONUS stations
+`Additional Information:`
+`Related Tasks: NOAA-taskTestNexradDownload`
+`Configuration: Default NOAA provider settings`
+`Data Samples: /store/local.gitignored/PAKC_sample.txt`
+`Additional Notes: Similar issues might affect other non-CONUS stations`
 
 ## Best Practices
 
