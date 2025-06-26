@@ -89,10 +89,10 @@ Step 3: Check error output
         "Invalid coordinate system" error in NOAARadarMeasureContainer
 
 Acceptance Criteria:
-[ ] Parser successfully handles Alaska region coordinate systems
-[ ] All NEXRAD stations in Alaska can be processed
-[ ] No coordinate system errors for any US territory
-[ ] Documentation updated with Alaska-specific considerations
+- Parser successfully handles Alaska region coordinate systems
+- All NEXRAD stations in Alaska can be processed
+- No coordinate system errors for any US territory
+- Documentation updated with Alaska-specific considerations
 
 Additional Information:
 Related Tasks: NOAA-taskTestNexradDownload
