@@ -111,10 +111,10 @@ Ideally, to be created in french, if not possible in english.
     - Include key identifying information
 
 2. Priority Guidelines:
-   Critical: System-breaking issues affecting operations
-   High: Major functionality issues with workarounds
-   Medium: Important features or non-critical bugs
-   Low: Minor enhancements or documentation updates
+   * Critical: System-breaking issues affecting operations
+   * High: Major functionality issues with workarounds
+   * Medium: Important features or non-critical bugs
+   * Low: Minor enhancements or documentation updates
 
 3. Description Quality:
     - Provide clear context
